@@ -1,20 +1,20 @@
 # 参考MVの深い分析(全文)
 
-2065本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
+2125本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
 
 - 全件の一覧(1行1本・全文のURLつき): [all.txt](https://raw.githubusercontent.com/choki126/mv-reference-analysis/main/all.txt)
 - 各ファイルの章: 0 要約 / 1 構成 / 2 画面 / 3 色 / 4 文字 / 5 カメラ / 6 カット / 7 音楽との同期 / 8 技法 / 9 制作の要素 / 10 物語・感情 / 11 見えなかった点
 
 ## ジャンル別
 
-- [2Dアニメ](genres/g01.md)(685本)
-- [分類なし](genres/g02.md)(561本)
-- [実写パフォーマンス](genres/g03.md)(360本)
+- [2Dアニメ](genres/g01.md)(688本)
+- [分類なし](genres/g02.md)(590本)
+- [実写パフォーマンス](genres/g03.md)(380本)
 - [3DCG](genres/g04.md)(121本)
-- [実写映画風](genres/g05.md)(92本)
+- [実写映画風](genres/g05.md)(97本)
 - [歌詞動画](genres/g06.md)(91本)
 - [一枚絵+カメラ移動](genres/g07.md)(54本)
-- [コラージュ・混合](genres/g08.md)(50本)
+- [コラージュ・混合](genres/g08.md)(53本)
 - [抽象・ビジュアライザ](genres/g09.md)(18本)
 - [モーショングラフィックス・文字中心](genres/g10.md)(15本)
 - [ゲーム映像](genres/g11.md)(14本)
@@ -24,21 +24,21 @@
 
 - [mix_7Ro9iNHAld0](sources/s01.md)(340本)
 - [mix_ARj1adoUoEU](sources/s02.md)(209本)
-- [mix_P2QCnjJAMrU](sources/s03.md)(201本)
+- [mix_P2QCnjJAMrU](sources/s03.md)(202本)
 - [nemuneko](sources/s04.md)(162本)
 - [mix_BncyGAFyvM8](sources/s05.md)(159本)
 - [ado](sources/s06.md)(142本)
 - [mix_M6kk](sources/s07.md)(129本)
 - [mix_LmZD-TU96q4](sources/s08.md)(94本)
-- [kitani](sources/s09.md)(82本)
-- [pl_PLR48](sources/s10.md)(64本)
-- [suisei](sources/s11.md)(64本)
-- [suu](sources/s12.md)(58本)
-- [imase](sources/s13.md)(48本)
-- [mix_eM9A8ixRDlQ](sources/s14.md)(40本)
-- [fuwa](sources/s15.md)(34本)
-- [mix_P2QC](sources/s16.md)(32本)
-- [mix_SR89b0qqRAg](sources/s17.md)(31本)
+- [mix_SR89b0qqRAg](sources/s09.md)(90本)
+- [kitani](sources/s10.md)(82本)
+- [pl_PLR48](sources/s11.md)(64本)
+- [suisei](sources/s12.md)(64本)
+- [suu](sources/s13.md)(58本)
+- [imase](sources/s14.md)(48本)
+- [mix_eM9A8ixRDlQ](sources/s15.md)(40本)
+- [fuwa](sources/s16.md)(34本)
+- [mix_P2QC](sources/s17.md)(32本)
 - [mix_EMqQgcXp0ksLBLrWU9H7aGSA](sources/s18.md)(28本)
 - [pl_PLtH1](sources/s19.md)(26本)
 - [mix_rm6FNpit15Q](sources/s20.md)(24本)
