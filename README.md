@@ -1,18 +1,18 @@
 # 参考MVの深い分析(全文)
 
-1414本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
+1444本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
 
 - 全件の一覧(1行1本・全文のURLつき): [all.txt](https://raw.githubusercontent.com/choki126/mv-reference-analysis/main/all.txt)
 - 各ファイルの章: 0 要約 / 1 構成 / 2 画面 / 3 色 / 4 文字 / 5 カメラ / 6 カット / 7 音楽との同期 / 8 技法 / 9 制作の要素 / 10 物語・感情 / 11 見えなかった点
 
 ## ジャンル別
 
-- [2Dアニメ](genres/g01.md)(610本)
+- [2Dアニメ](genres/g01.md)(611本)
 - [実写パフォーマンス](genres/g02.md)(273本)
-- [分類なし](genres/g03.md)(140本)
+- [分類なし](genres/g03.md)(168本)
 - [3DCG](genres/g04.md)(106本)
 - [歌詞動画](genres/g05.md)(74本)
-- [実写映画風](genres/g06.md)(71本)
+- [実写映画風](genres/g06.md)(72本)
 - [一枚絵+カメラ移動](genres/g07.md)(51本)
 - [コラージュ・混合](genres/g08.md)(43本)
 - [抽象・ビジュアライザ](genres/g09.md)(18本)
@@ -24,8 +24,8 @@
 
 - [mix_7Ro9iNHAld0](sources/s01.md)(340本)
 - [nemuneko](sources/s02.md)(162本)
-- [ado](sources/s03.md)(142本)
-- [mix_ARj1adoUoEU](sources/s04.md)(129本)
+- [mix_ARj1adoUoEU](sources/s03.md)(159本)
+- [ado](sources/s04.md)(142本)
 - [kitani](sources/s05.md)(82本)
 - [pl_PLR48](sources/s06.md)(64本)
 - [suisei](sources/s07.md)(64本)
