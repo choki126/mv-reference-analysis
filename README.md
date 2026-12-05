@@ -1,18 +1,18 @@
 # 参考MVの深い分析(全文)
 
-1444本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
+1510本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
 
 - 全件の一覧(1行1本・全文のURLつき): [all.txt](https://raw.githubusercontent.com/choki126/mv-reference-analysis/main/all.txt)
 - 各ファイルの章: 0 要約 / 1 構成 / 2 画面 / 3 色 / 4 文字 / 5 カメラ / 6 カット / 7 音楽との同期 / 8 技法 / 9 制作の要素 / 10 物語・感情 / 11 見えなかった点
 
 ## ジャンル別
 
-- [2Dアニメ](genres/g01.md)(611本)
-- [実写パフォーマンス](genres/g02.md)(273本)
-- [分類なし](genres/g03.md)(168本)
-- [3DCG](genres/g04.md)(106本)
+- [2Dアニメ](genres/g01.md)(615本)
+- [実写パフォーマンス](genres/g02.md)(287本)
+- [分類なし](genres/g03.md)(214本)
+- [3DCG](genres/g04.md)(107本)
 - [歌詞動画](genres/g05.md)(74本)
-- [実写映画風](genres/g06.md)(72本)
+- [実写映画風](genres/g06.md)(73本)
 - [一枚絵+カメラ移動](genres/g07.md)(51本)
 - [コラージュ・混合](genres/g08.md)(43本)
 - [抽象・ビジュアライザ](genres/g09.md)(18本)
@@ -23,8 +23,8 @@
 ## 出どころ別(チャンネル・ミックス・再生リスト)
 
 - [mix_7Ro9iNHAld0](sources/s01.md)(340本)
-- [nemuneko](sources/s02.md)(162本)
-- [mix_ARj1adoUoEU](sources/s03.md)(159本)
+- [mix_ARj1adoUoEU](sources/s02.md)(209本)
+- [nemuneko](sources/s03.md)(162本)
 - [ado](sources/s04.md)(142本)
 - [kitani](sources/s05.md)(82本)
 - [pl_PLR48](sources/s06.md)(64本)
@@ -32,13 +32,13 @@
 - [suu](sources/s08.md)(58本)
 - [imase](sources/s09.md)(48本)
 - [mix_eM9A8ixRDlQ](sources/s10.md)(40本)
-- [fuwa](sources/s11.md)(34本)
-- [mix_P2QC](sources/s12.md)(32本)
-- [pl_PLtH1](sources/s13.md)(26本)
-- [mix_rm6FNpit15Q](sources/s14.md)(24本)
-- [suisoh](sources/s15.md)(24本)
-- [kobo](sources/s16.md)(22本)
-- [mix_BncyGAFyvM8](sources/s17.md)(21本)
+- [mix_BncyGAFyvM8](sources/s11.md)(37本)
+- [fuwa](sources/s12.md)(34本)
+- [mix_P2QC](sources/s13.md)(32本)
+- [pl_PLtH1](sources/s14.md)(26本)
+- [mix_rm6FNpit15Q](sources/s15.md)(24本)
+- [suisoh](sources/s16.md)(24本)
+- [kobo](sources/s17.md)(22本)
 - [natori](sources/s18.md)(21本)
 - [mix_P2QCnjJAMrU](sources/s19.md)(16本)
 - [mix_M6kk](sources/s20.md)(14本)
