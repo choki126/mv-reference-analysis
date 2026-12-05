@@ -1,30 +1,30 @@
 # 参考MVの深い分析(全文)
 
-2006本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
+2065本。1本ごとに、動画の構成・画面・色・文字・カメラ・カット・音楽との同期・技法・見えなかった点を書いた全文の記録です。技法を学ぶための資料で、映像・音そのものは含みません。分析が増えるたびに、このリポジトリへ足していきます。
 
 - 全件の一覧(1行1本・全文のURLつき): [all.txt](https://raw.githubusercontent.com/choki126/mv-reference-analysis/main/all.txt)
 - 各ファイルの章: 0 要約 / 1 構成 / 2 画面 / 3 色 / 4 文字 / 5 カメラ / 6 カット / 7 音楽との同期 / 8 技法 / 9 制作の要素 / 10 物語・感情 / 11 見えなかった点
 
 ## ジャンル別
 
-- [2Dアニメ](genres/g01.md)(681本)
-- [分類なし](genres/g02.md)(526本)
-- [実写パフォーマンス](genres/g03.md)(344本)
+- [2Dアニメ](genres/g01.md)(685本)
+- [分類なし](genres/g02.md)(561本)
+- [実写パフォーマンス](genres/g03.md)(360本)
 - [3DCG](genres/g04.md)(121本)
-- [実写映画風](genres/g05.md)(91本)
-- [歌詞動画](genres/g06.md)(89本)
+- [実写映画風](genres/g05.md)(92本)
+- [歌詞動画](genres/g06.md)(91本)
 - [一枚絵+カメラ移動](genres/g07.md)(54本)
 - [コラージュ・混合](genres/g08.md)(50本)
 - [抽象・ビジュアライザ](genres/g09.md)(18本)
 - [モーショングラフィックス・文字中心](genres/g10.md)(15本)
-- [ゲーム映像](genres/g11.md)(13本)
+- [ゲーム映像](genres/g11.md)(14本)
 - [ダンス](genres/g12.md)(4本)
 
 ## 出どころ別(チャンネル・ミックス・再生リスト)
 
 - [mix_7Ro9iNHAld0](sources/s01.md)(340本)
 - [mix_ARj1adoUoEU](sources/s02.md)(209本)
-- [mix_P2QCnjJAMrU](sources/s03.md)(167本)
+- [mix_P2QCnjJAMrU](sources/s03.md)(201本)
 - [nemuneko](sources/s04.md)(162本)
 - [mix_BncyGAFyvM8](sources/s05.md)(159本)
 - [ado](sources/s06.md)(142本)
@@ -38,15 +38,15 @@
 - [mix_eM9A8ixRDlQ](sources/s14.md)(40本)
 - [fuwa](sources/s15.md)(34本)
 - [mix_P2QC](sources/s16.md)(32本)
-- [mix_EMqQgcXp0ksLBLrWU9H7aGSA](sources/s17.md)(28本)
-- [pl_PLtH1](sources/s18.md)(26本)
-- [mix_rm6FNpit15Q](sources/s19.md)(24本)
-- [suisoh](sources/s20.md)(24本)
-- [kobo](sources/s21.md)(22本)
-- [natori](sources/s22.md)(21本)
-- [singles3](sources/s23.md)(8本)
-- [echoes](sources/s24.md)(7本)
-- [mix_SR89b0qqRAg](sources/s25.md)(6本)
+- [mix_SR89b0qqRAg](sources/s17.md)(31本)
+- [mix_EMqQgcXp0ksLBLrWU9H7aGSA](sources/s18.md)(28本)
+- [pl_PLtH1](sources/s19.md)(26本)
+- [mix_rm6FNpit15Q](sources/s20.md)(24本)
+- [suisoh](sources/s21.md)(24本)
+- [kobo](sources/s22.md)(22本)
+- [natori](sources/s23.md)(21本)
+- [singles3](sources/s24.md)(8本)
+- [echoes](sources/s25.md)(7本)
 - [mix_iDxe](sources/s26.md)(5本)
 - [singles2](sources/s27.md)(5本)
 - [pl_PLqkhu](sources/s28.md)(3本)
